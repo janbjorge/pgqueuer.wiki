@@ -28,33 +28,22 @@
   - Coding conventions and standards
 
 ## Getting Started
-
 Dive into PgQueuer by installing the library and setting up your first job queue. [Start here](#installation-instructions) to learn about installation and initial configuration steps.
 
 ## User Guide
-
 Understand how to fully utilize PgQueuer with our comprehensive user guide. Learn about [enqueueing and dequeuing jobs](#how-to-enqueue-and-dequeue-jobs), managing job priorities, and handling different job statuses effectively.
 
 ## Examples
-
 Explore practical [examples](#examples) to see how PgQueuer can be integrated into various applications. These examples cover both basic implementations and more complex scenarios.
 
 ## API Documentation
-
 Access detailed API documentation [here](#api-documentation). This section includes thorough descriptions, parameters, return values, and code snippets to help you understand how to work with each part of PgQueuer.
 
 ## Troubleshooting
-
 Encounter an issue? Visit our [troubleshooting page](#troubleshooting) for assistance on common problems or learn how to reach out for more help.
 
 ## FAQ
-
 Have questions? Check out the [FAQ section](#faq) for quick answers to common inquiries about PgQueuer.
 
 ## Contributing
-
 Interested in contributing to the PgQueuer project? We welcome contributions of all forms. Check out our [contributing guidelines](#contributing) for more information on how you can get involved.
-
----
-
-This template is structured to provide a clear, comprehensive, and navigable wiki that can grow with your project. Adjust the links and sections according to your actual content and GitHub wiki setup.
